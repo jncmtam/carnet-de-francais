@@ -42,6 +42,21 @@ Trang được viết để chạy như một artifact trên claude.ai, nơi có
 - giọng đọc dùng giọng tiếng Pháp có sẵn của trình duyệt, nếu có;
 - “Đọc to” (nhận dạng giọng nói) và “Xưởng viết” (chấm bài) được ẩn đi.
 
+## Ứng dụng macOS
+
+Thư mục `macos/` chứa một ứng dụng macOS gốc (Swift + WebKit) đóng gói chính trang web này để dùng ngoại tuyến, có biểu tượng riêng, menu tiếng Việt và phím tắt.
+
+```bash
+macos/build.sh
+```
+
+Kết quả: `macos/build/Carnet de français.app` (chạy trên cả Apple Silicon và Intel, macOS 12 trở lên) và file `.zip` để chia sẻ. Kéo app vào thư mục Applications. Chỉ cần Command Line Tools của Xcode (`xcode-select --install`).
+
+- Phím tắt: ⌘1–⌘7 (Tổng quan, Bản đồ tư duy, Lộ trình, Tiến độ, Luyện tập, DELF/DALF, Thư viện), ⌘F tìm kiếm, ⌘[ / ⌘] quay lại / tiến tới, ⌘+ / ⌘− / ⌘0 cỡ chữ.
+- App nhớ trang đang xem và lưu tiến độ riêng của app (không chung với trình duyệt).
+- Liên kết ra ngoài mở bằng trình duyệt mặc định; nút sao chép bản sao lưu dùng clipboard của macOS.
+- App được ký ad-hoc, không công chứng với Apple: nếu gửi file `.zip` cho máy khác, lần đầu mở cần nhấp chuột phải → **Mở**.
+
 ## Cấu trúc
 
 ```
